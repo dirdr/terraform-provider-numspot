@@ -1,5 +1,18 @@
 # Changelog
 
+## [2.0.0](https://github.com/numspot/terraform-provider-numspot/compare/v1.11.0...v2.0.0) (2026-12-14)
+
+
+### ⚠ BREAKING CHANGES
+
+* **sdk:** registry version no longer accepts 2.13 (the API dropped it); the schema now validates OneOf [2.14]. version is a required attribute, so existing configs pinning version = "2.13" fail plan-time validation immediately and must switch to "2.14" (in-place update). Legacy 2.13 registries still refresh fine once the config targets 2.14. Acc tests, examples and cassettes updated to the supported versions (registry 2.14, kubernetes 1.34).
+
+### Miscellaneous Chores
+
+* **sdk:** refresh pinned public OAS snapshot to 2026-12-11 ([c24069c](https://github.com/numspot/terraform-provider-numspot/commit/c24069ceb4bef4ac49c41c16e60f29847fac23a5))
+* **sdk:** refresh pinned public OAS snapshot to 2026-12-11 ([83896c3](https://github.com/numspot/terraform-provider-numspot/commit/83896c3837bc3a871e149a3cb751ed04fe318acc))
+* **tooling:** pin tfplugindocs provider name and bump golangci-lint to v2.15.0 ([6d60976](https://github.com/numspot/terraform-provider-numspot/commit/6d609769cef40c83aef90f8ce1d7cb96bd23baff))
+
 ## [1.11.0](https://github.com/numspot/terraform-provider-numspot/compare/v1.10.0...v1.11.0) (2026-12-14)
 
 
